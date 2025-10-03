@@ -1,0 +1,55 @@
+{
+  "menu": [
+    {
+      "url": "/admin/dashboard",
+      "name": "Beranda",
+      "icon": "menu-icon fa-solid fa-house",
+      "slug": "pages-home"
+    },
+    {
+      "url": "",
+      "name": "Kerusakan / Gejala",
+      "icon": "menu-icon fa-regular fa-hard-drive",
+      "slug": "pages-kerusakan",
+      "submenu": [
+        {
+          "url": "admin/master/kerusakan",
+          "name": "Trouble / kerusakan",
+          "slug": "pages-kerusakan"
+        }
+      ]
+    },
+    {
+      "url": "",
+      "name": "Master Pengertian",
+      "icon": "menu-icon fa-solid fa-file-pen",
+      "slug": "pages-pengertian",
+      "submenu": [
+        {
+          "url": "admin/master/pengertian",
+          "name": "Pengertian",
+          "slug": "pages-pengertian"
+        }
+      ]
+    },
+    {
+      "url": "",
+      "name": "Management User",
+      "icon": "menu-icon fa-solid fa-users-gear",
+      "slug": "pages-user",
+      "submenu": [
+        {
+          "url": "admin/master/user",
+          "name": "User",
+          "slug": "pages-user"
+        }
+      ]
+    },
+    {
+      "url": "/",
+      "name": "Published",
+      "icon": "menu-icon fa-solid fa-globe",
+      "slug": "home"
+    }
+  ]
+}
